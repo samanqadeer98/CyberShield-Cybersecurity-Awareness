@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberShield is an educational cybersecurity awareness website for learning safer online habits.">
+  <title>CyberShield | Stay Safe Online</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="CyberShield home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>Cyber<span class="brand-accent">Shield</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="primaryNav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#tools">Explore</a>
+        <a class="nav-link" href="#password">Password</a>
+        <a class="nav-link" href="#phishing">Phishing</a>
+        <a class="nav-link" href="#url-checker">URL Check</a>
+        <a class="nav-link" href="#quiz">Quiz</a>
+        <a class="nav-link nav-cta" href="#safety">Safety Guide <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> YOUR DIGITAL SAFETY STARTS HERE</div>
+          <h1>Make your<br>online world <span class="gradient-text">safer.</span></h1>
+          <p class="hero-description">Build smarter cyber habits with simple, interactive tools. Learn to recognize risky links, suspicious messages, and weak passwords.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#tools">Explore the tools <span aria-hidden="true">→</span></a>
+            <a class="button button-quiet" href="#safety">Learn safe habits</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-icon" aria-hidden="true">⌁</div>
+            <p><strong>Learn safely.</strong> Your password is checked in your browser and is not saved by this demo.</p>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Decorative digital shield illustration">
+          <div class="orbit orbit-outer"></div>
+          <div class="orbit orbit-inner"></div>
+          <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
+          <div class="shield-card">
+            <div class="shield-top"><span>CYBER PROTECTION</span><span class="live-dot"></span></div>
+            <div class="shield-art">
+              <div class="shield-ring"></div>
+              <div class="shield-symbol">✓</div>
+            </div>
+            <div class="shield-bottom">
+              <div><small>SECURITY STATUS</small><strong>Stay aware</strong></div>
+              <span class="status-pill">LEARN</span>
+            </div>
+          </div>
+          <div class="floating-chip chip-top"><span class="chip-icon">⌑</span><span><small>LINK CHECK</small><strong>Think before you click</strong></span></div>
+          <div class="floating-chip chip-bottom"><span class="chip-icon">✳</span><span><small>ACCOUNT SAFETY</small><strong>Use strong passwords</strong></span></div>
+        </div>
+      </div>
+      <div class="container hero-bottom">
+        <span>4 INTERACTIVE LEARNING TOOLS</span><span class="hero-line"></span><span>BUILT FOR EVERYDAY USERS</span>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">LEARN BY DOING</div><h2>Your cyber safety toolkit</h2></div>
+          <p>Choose a tool, try a safe example, and understand what to look for in everyday online situations.</p>
+        </div>
+        <div class="tool-grid">
+          <a class="tool-card" href="#password">
+            <div class="tool-icon icon-purple">⌑</div><span class="card-number">01 / PASSWORDS</span>
+            <h3>Password strength</h3><p>Understand what makes a password harder to guess.</p>
+            <span class="card-link">Try the checker <b>→</b></span>
+          </a>
+          <a class="tool-card" href="#phishing">
+            <div class="tool-icon icon-orange">✉</div><span class="card-number">02 / PHISHING</span>
+            <h3>Phishing detection</h3><p>Practice spotting suspicious messages and common tricks.</p>
+            <span class="card-link">Play the game <b>→</b></span>
+          </a>
+          <a class="tool-card" href="#url-checker">
+            <div class="tool-icon icon-blue">↗</div><span class="card-number">03 / URL SAFETY</span>
+            <h3>Suspicious URL check</h3><p>Review a link for warning signs before opening it.</p>
+            <span class="card-link">Check a sample URL <b>→</b></span>
+          </a>
+          <a class="tool-card" href="#quiz">
+            <div class="tool-icon icon-green">◎</div><span class="card-number">04 / KNOWLEDGE</span>
+            <h3>Cybersecurity quiz</h3><p>Test your knowledge with 15 practical questions.</p>
+            <span class="card-link">Take the quiz <b>→</b></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section" id="password">
+      <div class="container feature-grid">
+        <div class="feature-intro">
+          <div class="eyebrow">01 / PASSWORD CHECKER</div>
+          <h2>Stronger passwords.<br><span class="gradient-text">Safer accounts.</span></h2>
+          <p>A strong password helps protect your accounts. Try a made-up example to see how length and character variety affect this educational estimate.</p>
+          <ul class="feature-points">
+            <li><span>✓</span> Check password length and character types</li>
+            <li><span>✓</span> Get clear improvement suggestions</li>
+            <li><span>✓</span> See a visual strength meter</li>
+          </ul>
+          <div class="notice notice-soft"><strong>Privacy reminder</strong><br>Do not enter a real password. This demo checks the text locally and does not save it.</div>
+        </div>
+        <div class="panel password-panel">
+          <div class="panel-heading"><div><span class="panel-kicker">INTERACTIVE TOOL</span><h3>Password analyzer</h3></div><span class="panel-badge">LOCAL DEMO</span></div>
+          <label class="field-label" for="passwordInput">Try a sample password (unlimited checks)</label>
+          <div class="input-with-action">
+            <input id="passwordInput" type="password" placeholder="Type a made-up password" autocomplete="off" spellcheck="false">
+            <button class="show-button" id="togglePassword" type="button" aria-label="Show password">Show</button>
+          </div>
+          <div class="strength-row"><span>Estimated strength</span><strong id="strengthLabel" class="strength-neutral">Not checked</strong></div>
+          <div class="strength-track" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="strengthProgress"><span id="strengthBar"></span></div>
+          <div class="criteria-list" id="passwordCriteria">
+            <div data-check="length"><span class="criteria-mark">○</span> 12 or more characters</div>
+            <div data-check="case"><span class="criteria-mark">○</span> Uppercase and lowercase letters</div>
+            <div data-check="number"><span class="criteria-mark">○</span> At least one number</div>
+            <div data-check="special"><span class="criteria-mark">○</span> At least one special character</div>
+            <div data-check="long"><span class="criteria-mark">○</span> 16 or more characters (extra strength)</div>
+          </div>
+          <div class="password-actions"><button class="button button-primary button-full" id="checkPassword" type="button">Check password <span>→</span></button><button class="button button-secondary button-full" id="clearPassword" type="button">Clear and try another</button></div>
+          <div class="result-box" id="passwordResult" role="status" aria-live="polite">Your result and suggestions will appear here.</div>
+          <p class="micro-note">This is a basic educational estimate, not a professional password-audit service.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="phishing">
+      <div class="container">
+        <div class="section-heading section-heading-light">
+          <div><div class="eyebrow">02 / PHISHING DETECTION GAME</div><h2>Would you trust this message?</h2></div>
+          <p>Scammers may use urgency, unexpected prizes, or requests for private information. Read each example and make your choice.</p>
+        </div>
+        <div class="phishing-layout">
+          <div class="phishing-info">
+            <div class="game-stat"><span class="stat-icon">✉</span><div><strong id="phishProgressText">Scenario 1 of 10</strong><small>TRAINING SCENARIOS</small></div></div>
+            <div class="game-progress"><span id="phishProgressBar"></span></div>
+            <p class="game-instruction">Review the sender and message. Is it suspicious or does it appear legitimate?</p>
+            <div class="score-display"><span>YOUR SCORE</span><strong id="phishScore">0 <small>/ 10</small></strong></div>
+            <button class="text-button" id="restartPhishing" type="button">↻ Restart game</button>
+          </div>
+          <div class="message-card">
+            <div class="message-card-top"><span class="mail-avatar">M</span><div><strong id="phishSender">Account Support</strong><small id="phishAddress">notice@example.test</small></div><span class="sample-tag">SAMPLE</span></div>
+            <div class="message-subject"><small>SUBJECT</small><h3 id="phishSubject">Review your account activity</h3></div>
+            <p class="message-body" id="phishBody">We noticed an unusual sign-in attempt. Please review your account activity through the official website.</p>
+            <div class="message-warning" id="phishHint">Tip: Check the sender and avoid clicking unexpected links.</div>
+            <div class="choice-actions" id="phishChoices">
+              <button class="choice-button choice-danger" id="phishSuspicious" type="button"><span>!</span> Suspicious</button>
+              <button class="choice-button choice-safe" id="phishLegitimate" type="button"><span>✓</span> Appears legitimate</button>
+            </div>
+            <div class="feedback-area" id="phishFeedback" role="status" aria-live="polite" hidden></div>
+            <button class="button button-primary button-full" id="nextPhishing" type="button" hidden>Next scenario →</button>
+          </div>
+        </div>
+        <p class="dark-disclaimer">All messages are fictional training examples. A message that appears legitimate can still be fraudulent; verify through an official channel.</p>
+      </div>
+    </section>
+
+    <section class="section url-section" id="url-checker">
+      <div class="container url-grid">
+        <div class="url-copy">
+          <div class="eyebrow">03 / SUSPICIOUS URL CHECKER</div>
+          <h2>Pause before<br>you <span class="gradient-text">click.</span></h2>
+          <p>Links can hide misleading destinations. Enter a sample URL to check for common warning signs such as unusual formatting, IP addresses, or shortened links.</p>
+          <div class="url-tip"><span>i</span><p><strong>Good habit</strong><br>When in doubt, open the official website by typing its address yourself instead of following an unexpected link.</p></div>
+        </div>
+        <div class="panel url-panel">
+          <div class="panel-heading"><div><span class="panel-kicker">LINK REVIEW</span><h3>URL safety check</h3></div><span class="url-icon">↗</span></div>
+          <label class="field-label" for="urlInput">Paste a URL or use a sample</label>
+          <div class="url-input-wrap"><span>⌁</span><input id="urlInput" type="text" placeholder="https://example.com" autocomplete="off" spellcheck="false"></div>
+          <div class="sample-links"><button type="button" class="sample-link" data-url="https://www.example.com">Use normal sample</button><button type="button" class="sample-link" data-url="http://192.0.2.10/account/verify">Use IP sample</button><button type="button" class="sample-link" data-url="https://secure-login.example.test/verify-now">Use unusual sample</button></div>
+          <button class="button button-primary button-full" id="checkUrl" type="button">Analyze URL <span>→</span></button>
+          <div class="url-result" id="urlResult" role="status" aria-live="polite">
+            <div class="url-result-icon">?</div><div><strong>Waiting for a URL</strong><p>Enter a link to see its basic warning indicators.</p></div>
+          </div>
+          <div class="warning-list" id="urlWarnings"></div>
+          <p class="micro-note">This checker uses simple local rules. It does not visit the URL, scan websites, or check live threat databases. No warning signs does not mean a link is safe.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">04 / KNOWLEDGE CHECK</div><h2>Test what you know</h2></div>
+          <p>Answer 15 questions about everyday cybersecurity. Read the explanation after each answer to learn as you go.</p>
+        </div>
+        <div class="quiz-shell">
+          <div class="quiz-sidebar">
+            <div class="quiz-emblem">◎</div><span class="panel-kicker">CYBER KNOWLEDGE</span>
+            <h3>Small steps make a safer digital life.</h3>
+            <p>Choose the best answer. Your score is shown when you finish.</p>
+            <div class="quiz-score"><span>YOUR SCORE</span><strong id="quizScore">0 <small>/ 15</small></strong></div>
+          </div>
+          <div class="quiz-main">
+            <div class="quiz-topline"><span id="quizQuestionCount">QUESTION 01 / 15</span><span id="quizProgressPercent">0% COMPLETE</span></div>
+            <div class="quiz-progress"><span id="quizProgressBar"></span></div>
+            <div id="quizQuestionArea">
+              <h3 id="quizQuestion">What should you do if an unexpected message asks for your password?</h3>
+              <div class="quiz-options" id="quizOptions"></div>
+              <div class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite" hidden></div>
+              <button class="button button-primary quiz-next" id="nextQuestion" type="button" disabled>Next question →</button>
+            </div>
+            <div class="quiz-finish" id="quizFinish" hidden>
+              <div class="finish-icon">✓</div><span class="panel-kicker">QUIZ COMPLETED</span><h3 id="quizFinishTitle">Well done!</h3><p id="quizFinishText">You have completed the cybersecurity quiz.</p>
+              <div class="finish-score" id="quizFinalScore">0 / 15</div>
+              <button class="button button-primary" id="restartQuiz" type="button">Try again ↻</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section safety-section" id="safety">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="eyebrow">EVERYDAY PROTECTION</div><h2>Four habits worth keeping</h2></div>
+          <p>Cybersecurity is not one action. A few consistent habits can reduce common online risks.</p>
+        </div>
+        <div class="safety-grid">
+          <article class="safety-card"><span class="safety-number">01</span><div class="safety-icon">⌑</div><h3>Use unique passwords</h3><p>Use long, unique passwords for different accounts. A password manager can help you manage them.</p></article>
+          <article class="safety-card"><span class="safety-number">02</span><div class="safety-icon">✉</div><h3>Question unexpected messages</h3><p>Be careful with urgent requests, unexpected attachments, prizes, and requests for private details.</p></article>
+          <article class="safety-card"><span class="safety-number">03</span><div class="safety-icon">↗</div><h3>Check links carefully</h3><p>Look at the real domain and use official websites or apps when checking an account or payment.</p></article>
+          <article class="safety-card"><span class="safety-number">04</span><div class="safety-icon">✳</div><h3>Enable extra protection</h3><p>Turn on multi-factor authentication and install software and security updates from trusted sources.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div><div class="eyebrow">ABOUT CYBERSHIELD</div><h2>Awareness is your<br><span class="gradient-text">first line of defense.</span></h2></div>
+        <div class="about-copy"><p>CyberShield is an educational website designed to help students and beginner users understand common online safety risks through simple interactive activities.</p><p>It demonstrates basic user-interface design, visual feedback, responsive layouts, 2D styling, animation, and a simple CSS 3D transformation.</p><div class="privacy-note"><strong>Privacy and limitations</strong><p>This learning prototype does not create accounts, store passwords, save quiz scores, or connect to live threat-intelligence services. Its checks are educational and cannot guarantee security.</p></div></div>
+      </div>
+      <div class="container">
+        <div class="demo-3d-wrap">
+          <div class="demo-3d-copy"><span class="panel-kicker"></span><h3>Explore a simple 3D interface effect</h3><p>This card demonstrates perspective, rotation, front/back faces, gradient lighting, and shadow using CSS.</p></div>
+          <button class="flip-card" id="flipCard" type="button" aria-pressed="false" aria-label="Flip the 3D demonstration card">
+            <span class="flip-card-inner">
+              <span class="flip-face flip-front"><span class="flip-symbol">✦</span><strong>CYBERSHIELD</strong><small>CLICK TO FLIP</small></span>
+              <span class="flip-face flip-back"><strong>STAY ALERT</strong><small>Think. Check. Protect.</small><span class="flip-symbol">✓</span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>Cyber<span class="brand-accent">Shield</span></span></a><p>Learn safer habits. Make smarter clicks.</p><a href="#home" class="back-top">Back to top ↑</a></div>
+    <div class="container footer-bottom"><span>© <span id="currentYear"></span> CyberShield Educational Project</span><span>Made for cybersecurity awareness and learning.</span></div>
+  </footer>
+</body>
+</html>
